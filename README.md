@@ -47,7 +47,7 @@ O foco principal é garantir que **apenas dados confiáveis** avancem entre cama
 ---
 
 
-##🚀 Como executar o projeto
+## 🚀 Como executar o projeto
 1. **Subir o ambiente Docker:** docker-compose up -d
 
 2. **Gerar dados na camada Bronze:** python app/generate_data.py
